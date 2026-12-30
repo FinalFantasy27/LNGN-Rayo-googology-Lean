@@ -22,10 +22,9 @@ The project has established the following results.
 
 Under the unrestricted free-variable reading of the original Henkin schema, the formula
 
-\[
+```math
 P(x,y)\equiv x=y
-\]
-
+```
 requires one fixed Henkin witness to equal every element of the domain.
 
 Consequently, the original theory has no model.
@@ -34,8 +33,8 @@ Consequently, the original theory has no model.
 
 Two alternatives are developed:
 
-- \(T_{\min}\): restrict Henkin formulas to exactly one free variable, the variable being witnessed.
-- \(T_{\mathrm{par}}\): allow arbitrary additional free variables and make the witness depend on their assigned values.
+- $`T_{\min}`$: restrict Henkin formulas to exactly one free variable, the variable being witnessed.
+- $`T_{\mathrm{par}}`$: allow arbitrary additional free variables and make the witness depend on their assigned values.
 
 Both repairs admit consistency constructions.
 
@@ -43,31 +42,27 @@ Both repairs admit consistency constructions.
 
 Define
 
-\[
+```math
 W=\mathrm{ZFC}+
-\text{arbitrarily high worldly heights},
-\]
-
-\[
+\text{arbitrarily high worldly heights (a proper class of worldly cardinals)},
+```
+```math
 E=\mathrm{ZFC}+
-\text{arbitrarily high elementary rank-segment pairs},
-\]
-
-\[
+\text{arbitrarily high elementary rank-segment pairs (a proper class of otherworldly cardinals)},
+```
+```math
 D=\mathrm{ZFC}+
 \text{arbitrarily high rank segments carrying an expanded ZFC structure with truth and global choice},
-\]
-
+```
 and
 
-\[
+```math
 I=\mathrm{ZFC}+
 \text{there exists a strongly inaccessible cardinal}.
-\]
-
+```
 The principal consistency results are
 
-\[
+```math
 \boxed{
 W<_{\mathrm{cons}}E
 \equiv_{\mathrm{cons}}T_{\min}
@@ -75,45 +70,41 @@ W<_{\mathrm{cons}}E
 \equiv_{\mathrm{cons}}T_{\mathrm{par}}
 <_{\mathrm{cons}}I.
 }
-\]
-
+```
 ## 4. Parameterized Henkin witnesses recover truth and global choice
 
-For every pure set-theoretic formula \(\varphi(\vec a)\), define
+For every pure set-theoretic formula $`\varphi(\vec a)`$, define
 
-\[
+```math
 Q_\varphi(x,\vec a)=
 (\varphi(\vec a)\land x=1)
 \lor
 (\neg\varphi(\vec a)\land x=0).
-\]
-
+```
 The parameterized Henkin principle gives
 
-\[
+```math
 \varphi(\vec a)
 \iff
 \Theta(\ulcorner Q_\varphi\urcorner,i,\vec a)=1.
-\]
-
-This defines a uniform first-order truth predicate for the pure membership language. The formula \(x\in a\) similarly yields a global choice function.
+```
+This defines a uniform first-order truth predicate for the pure membership language. The formula $`x\in a`$ similarly yields a global choice function.
 
 Both constructions have Lean-verified first-order semantic cores.
 
 ## 5. Model-relative Rayo unboundedness
 
-A fixed formula stating that GCH first fails at \(\aleph_x\) can uniquely define any prescribed standard natural number in a suitable forcing extension.
+A fixed formula stating that GCH first fails at $`\aleph_x`$ can uniquely define any prescribed standard natural number in a suitable forcing extension.
 
-Thus, for a fixed sufficient formula-length budget \(k\),
+Thus, for a fixed sufficient formula-length budget $`k`$,
 
-\[
+```math
 \boxed{
 \forall n\in\mathbb N\;
 \exists M_n\;
 R_{M_n}(k)>n.
 }
-\]
-
+```
 The forcing construction, fixed formula, and resulting uniform unboundedness theorem have been connected to actual Lean formalizations.
 
 ## 6. Model dependence of repaired LNGN
@@ -145,66 +136,62 @@ The Japanese manuscript is the principal source for the detailed language defini
 
 The original construction uses an outer language
 
-\[
+```math
 L_{\mathrm{out}}=\{\in,U\}.
-\]
+```
+The symbol $`U`$ describes a hierarchy of internal structures:
 
-The symbol \(U\) describes a hierarchy of internal structures:
-
-\[
+```math
 U(\alpha).
-\]
-
+```
 The inner language contains:
 
-- Membership \(\in\).
-- The hierarchy symbol \(U\).
-- A Henkin witness symbol \(\Theta\).
-- Countably many additional constants \(c_i\).
-- Additional function symbols \(f_{a,i}\).
-- Additional relation symbols \(r_{a,i}\).
+- Membership $`\in`$.
+- The hierarchy symbol $`U`$.
+- A Henkin witness symbol $`\Theta`$.
+- Countably many additional constants $`c_i`$.
+- Additional function symbols $`f_{a,i}`$.
+- Additional relation symbols $`r_{a,i}`$.
 
 The inner language has its own formula coding and satisfaction relation.
 
-The outer theory includes separation and replacement schemes allowing formulas involving \(U\).
+The outer theory includes separation and replacement schemes allowing formulas involving $`U`$.
 
 The internal structures are required to satisfy three main conditions.
 
 ### U1. Internal set theory and Henkin witnesses
 
-Each \(U(\alpha)\) has an internal domain carrying an expanded ZFC structure.
+Each $`U(\alpha)`$ has an internal domain carrying an expanded ZFC structure.
 
 The internal theory includes the relevant additional symbols and Henkin witness axioms.
 
 ### U2. Coherence of the hierarchy
 
-At a later stage \(\alpha\), the internal interpretation of earlier stages agrees with their previously constructed values:
+At a later stage $`\alpha`$, the internal interpretation of earlier stages agrees with their previously constructed values:
 
-\[
+```math
 U^\alpha(\beta)=U(\beta)
 \qquad(\beta<\alpha).
-\]
-
+```
 This makes the hierarchy coherent.
 
 ### U3. Internal domain and membership
 
 The domain and membership relation of each internal structure are required to provide the prescribed set-theoretic interpretation.
 
-In the rank-model constructions used in this project, the domain is a rank segment \(V_\kappa\) with its actual membership relation.
+In the rank-model constructions used in this project, the domain is a rank segment $`V_\kappa`$ with its actual membership relation.
 
 ## 1.3. The original Henkin principle
 
-Let \(P\) be a formula not containing \(\Theta\), and let \(x_i\) be the variable to be witnessed.
+Let $`P`$ be a formula not containing $`\Theta`$, and let $`x_i`$ be the variable to be witnessed.
 
 The intended Henkin condition is schematically
 
-\[
+```math
 \exists x_i\,P
 \longrightarrow
 P[\Theta(\ulcorner P\urcorner)/x_i].
-\]
-
+```
 In the original unrestricted version, the formula may contain other free variables, but the witness does not depend on their values.
 
 This leads to the inconsistency described below.
@@ -213,39 +200,34 @@ This leads to the inconsistency described below.
 
 Take
 
-\[
+```math
 P(x_1,x_2)\equiv x_1=x_2.
-\]
+```
+For every $`y`$,
 
-For every \(y\),
-
-\[
+```math
 \exists x(x=y).
-\]
-
+```
 The Henkin instance therefore requires
 
-\[
+```math
 \Theta(\ulcorner P\urcorner)=y
-\]
-
-for every \(y\) in the domain.
+```
+for every $`y`$ in the domain.
 
 Hence
 
-\[
+```math
 \forall y\;
 \Theta(\ulcorner P\urcorner)=y.
-\]
-
+```
 Internal ZFC supplies at least two distinct objects, giving a contradiction.
 
 Therefore
 
-\[
+```math
 \boxed{T_{\mathrm{original}}\vdash\bot}
-\]
-
+```
 under the literal unrestricted schema.
 
 The contradiction is already present in the internal Henkin condition; U2 and U3 play no role in deriving it.
@@ -256,105 +238,95 @@ The contradiction is already present in the internal Henkin condition; U2 and U3
 
 ## 2.1. Single-free-variable repair
 
-Define \(T_{\min}\) by restricting Henkin formulas to those satisfying
+Define $`T_{\min}`$ by restricting Henkin formulas to those satisfying
 
-\[
+```math
 \operatorname{FV}(P)=\{x_i\},
-\]
-
-with \(P\) containing no occurrence of \(\Theta\).
+```
+with $`P`$ containing no occurrence of $`\Theta`$.
 
 The witness principle becomes
 
-\[
+```math
 \exists x_i\,P(x_i)
 \longrightarrow
 P(\Theta(\ulcorner P\urcorner)).
-\]
-
-The equality counterexample is excluded because \(x_1=x_2\) has two free variables.
+```
+The equality counterexample is excluded because $`x_1=x_2`$ has two free variables.
 
 For each admissible formula code, a witness can be selected from its definable solution set. This yields a model satisfying the repaired Henkin condition.
 
 ## 2.2. Parameterized Henkin repair
 
-Define \(T_{\mathrm{par}}\) by allowing additional free variables and making the witness depend on their assignments:
+Define $`T_{\mathrm{par}}`$ by allowing additional free variables and making the witness depend on their assignments:
 
-\[
+```math
 \exists x_i\,P(x_i,\vec y)
 \longrightarrow
 P\bigl(
 \Theta(\ulcorner P\urcorner,i,\vec y),
 \vec y
 \bigr).
-\]
-
+```
 The formula code, witnessed variable index, and parameter tuple form the input key.
 
 For the equality formula,
 
-\[
+```math
 P(x,y)\equiv x=y,
-\]
-
+```
 the repaired condition gives
 
-\[
+```math
 \Theta(\ulcorner P\urcorner,i,y)=y.
-\]
-
+```
 Every parameter assignment receives its own witness. The equality contradiction disappears.
 
-The parameterized construction recovers the usual Skolem witness mechanism while retaining the original restriction that the witnessed formula must not contain \(\Theta\).
+The parameterized construction recovers the usual Skolem witness mechanism while retaining the original restriction that the witnessed formula must not contain $`\Theta`$.
 
 ## 2.3. Truth-predicate recovery
 
-For a pure set-theoretic formula \(\varphi(\vec a)\), define
+For a pure set-theoretic formula $`\varphi(\vec a)`$, define
 
-\[
+```math
 Q_\varphi(x,\vec a)=
 (\varphi(\vec a)\land x=1)
 \lor
 (\neg\varphi(\vec a)\land x=0).
-\]
-
+```
 Exactly one object satisfies this formula:
 
-\[
+```math
 \begin{cases}
 x=1,&\varphi(\vec a),\\
 x=0,&\neg\varphi(\vec a).
 \end{cases}
-\]
-
+```
 The parameterized Henkin witness is therefore unique, and
 
-\[
+```math
 \operatorname{Tr}_\kappa(\ulcorner\varphi\urcorner,\vec a)
 \iff
 \Theta(\ulcorner Q_\varphi\urcorner,i,\vec a)=1.
-\]
-
+```
 This defines the satisfaction relation for the pure membership language.
 
-The construction is uniform in formula codes and assignments. It does not define truth for the expanded language containing \(\Theta\).
+The construction is uniform in formula codes and assignments. It does not define truth for the expanded language containing $`\Theta`$.
 
 ## 2.4. Global choice recovery
 
 Apply the parameterized Henkin principle to
 
-\[
+```math
 P(x,a)\equiv x\in a.
-\]
-
-For every nonempty set \(a\), the resulting witness belongs to \(a\).
+```
+For every nonempty set $`a`$, the resulting witness belongs to $`a`$.
 
 Thus
 
-\[
+```math
 C(a)=\Theta(\ulcorner x\in a\urcorner,i,a)
-\]
-
+```
 defines a global choice function, with a fixed default value on the empty set.
 
 The recovered truth predicate and choice function are uniformly definable in the expanded structure. Consequently, separation and replacement remain valid even in formulas containing both symbols.
@@ -367,7 +339,7 @@ The recovered truth predicate and choice function are uniformly definable in the
 
 Define
 
-\[
+```math
 \begin{aligned}
 E=\mathrm{ZFC}+\forall\gamma\in\mathrm{Ord}\;
 \exists\delta,\kappa\in\mathrm{Ord}\;(&
@@ -375,67 +347,61 @@ E=\mathrm{ZFC}+\forall\gamma\in\mathrm{Ord}\;
 &\land V_\delta\prec V_\kappa\\
 &\land V_\kappa\models\mathrm{ZFC}).
 \end{aligned}
-\]
-
+```
 The relation
 
-\[
+```math
 V_\delta\prec V_\kappa
-\]
-
-means that the two rank structures agree on every first-order formula and every assignment from \(V_\delta\).
+```
+means that the two rank structures agree on every first-order formula and every assignment from $`V_\delta`$.
 
 The principle requires such elementary rank-segment pairs above every ordinal.
 
 ### Consistency theorem
 
-\[
+```math
 \boxed{
 \operatorname{Con}(T_{\min})
 \iff
 \operatorname{Con}(E).
 }
-\]
-
+```
 The forward construction extracts elementary rank segments from the repaired LNGN hierarchy.
 
-The reverse construction uses E to build the coherent hierarchy \(U(\alpha)\), with Henkin witnesses selected from lower elementary rank segments.
+The reverse construction uses E to build the coherent hierarchy $`U(\alpha)`$, with Henkin witnesses selected from lower elementary rank segments.
 
 This gives an exact pure set-theoretic characterization of the consistency strength of the single-free-variable repair.
 
 ## 3.2. The theory D
 
-For a rank \(V_\kappa\), let \(H(\kappa)\) assert:
+For a rank $`V_\kappa`$, let $`H(\kappa)`$ assert:
 
-1. \(V_\kappa\models\mathrm{ZFC}\).
-2. The full first-order satisfaction relation \(\operatorname{Tr}_\kappa\) for \((V_\kappa,\in)\) is coded as a set.
-3. A set-coded global choice function \(C\) exists.
+1. $`V_\kappa\models\mathrm{ZFC}`$.
+2. The full first-order satisfaction relation $`\operatorname{Tr}_\kappa`$ for $`(V_\kappa,\in)`$ is coded as a set.
+3. A set-coded global choice function $`C`$ exists.
 4. The expanded structure
 
-\[
+```math
 (V_\kappa,\in,\operatorname{Tr}_\kappa,C)
-\]
-
+```
 satisfies all expanded ZFC instances, including separation and replacement with both additional predicates.
 
 Define
 
-\[
+```math
 D=\mathrm{ZFC}+
 \forall\gamma\in\mathrm{Ord}\;
 \exists\kappa>\gamma\;H(\kappa).
-\]
-
+```
 ### Parameterized consistency theorem
 
-\[
+```math
 \boxed{
 \operatorname{Con}(T_{\mathrm{par}})
 \iff
 \operatorname{Con}(D).
 }
-\]
-
+```
 The forward direction recovers truth and choice in every sufficiently high internal rank structure.
 
 The reverse direction uses the expanded truth predicate and choice function to construct the parameter-dependent Henkin witness function and the entire coherent hierarchy.
@@ -444,7 +410,7 @@ The reverse direction uses the expanded truth predicate and choice function to c
 
 The comparison is settled by the following theorem:
 
-\[
+```math
 \boxed{
 W<_{\mathrm{cons}}E
 \equiv_{\mathrm{cons}}T_{\min}
@@ -452,14 +418,13 @@ W<_{\mathrm{cons}}E
 \equiv_{\mathrm{cons}}T_{\mathrm{par}}
 <_{\mathrm{cons}}I.
 }
-\]
-
+```
 Here:
 
-- \(W\) is ZFC plus arbitrarily high worldly heights.
-- \(E\) is the elementary rank-segment reflection theory.
-- \(D\) is the expanded truth-and-choice reflection theory.
-- \(I\) is ZFC plus an inaccessible cardinal.
+- $`W`$ is ZFC plus arbitrarily high worldly heights.
+- $`E`$ is the elementary rank-segment reflection theory.
+- $`D`$ is the expanded truth-and-choice reflection theory.
+- $`I`$ is ZFC plus an inaccessible cardinal.
 
 The first repair has exactly the consistency strength of E.
 
@@ -479,15 +444,14 @@ Neither repair requires a proper class of inaccessible cardinals.
 
 The original Japanese manuscript defines a hierarchy of ordinal indices using
 
-\[
+```math
 \mathrm{CNF}:\mathbb N\longrightarrow\varepsilon_0.
-\]
+```
+Its function $`f`$ counts distinct natural numbers that are uniquely definable in selected internal structures under a finite coding budget.
 
-Its function \(f\) counts distinct natural numbers that are uniquely definable in selected internal structures under a finite coding budget.
+For an external model $`M`$, write
 
-For an external model \(M\), write
-
-\[
+```math
 D_M(n)=
 \left\{
 m\in\mathbb N:
@@ -497,90 +461,81 @@ m\in\mathbb N:
 U(\mathrm{CNF}(i))\text{ uniquely defines }m
 \end{array}
 \right\}.
-\]
-
+```
 The same number is counted only once, even when several formula-stage pairs define it.
 
 Then
 
-\[
+```math
 f_M(n)=\sum_{m\in D_M(n)}m.
-\]
-
+```
 Uniqueness is evaluated over the entire internal domain, using the prescribed natural-number representation.
 
 ## 4.2. Iteration
 
 The original construction iterates this function ten times, starting from the specified initial input
 
-\[
+```math
 N_0=10\uparrow^{(10)}10.
-\]
-
+```
 Schematically,
 
-\[
+```math
 \boxed{
 \operatorname{LNGN}_M=f_M^{\,10}(N_0).
 }
-\]
-
+```
 The original coding conventions and formula budgets are retained in the formal analysis.
 
 ## 4.3. Dependence on additional constants
 
-The original language includes additional symbols such as \(c_i\), \(f_{a,i}\), and \(r_{a,i}\).
+The original language includes additional symbols such as $`c_i`$, $`f_{a,i}`$, and $`r_{a,i}`$.
 
 Their interpretations can influence which natural numbers are definable within a given budget.
 
 For example, choose
 
-\[
+```math
 c_0=\{N\}.
-\]
-
+```
 Then the short formula
 
-\[
+```math
 x\in c_0
-\]
+```
+uniquely defines $`N`$.
 
-uniquely defines \(N\).
+The original encoding of the relevant symbols gives a code below the initial budget $`N_0`$.
 
-The original encoding of the relevant symbols gives a code below the initial budget \(N_0\).
-
-Consequently, varying the interpretation of \(c_0\) can make \(f_M(N_0)\) arbitrarily large.
+Consequently, varying the interpretation of $`c_0`$ can make $`f_M(N_0)`$ arbitrarily large.
 
 The same effect can be obtained through the Henkin witness function by assigning an arbitrary natural number to the witness for a fixed tautological formula.
 
 ## 4.4. Tenfold unboundedness
 
-For any prescribed \(N\), choose the witness or additional constant interpretation so that the fixed definable value is at least \(N\), with \(N\) also exceeding the initial budget.
+For any prescribed $`N`$, choose the witness or additional constant interpretation so that the fixed definable value is at least $`N`$, with $`N`$ also exceeding the initial budget.
 
 Then
 
-\[
+```math
 f_M(n)\geq N
-\]
-
-for every subsequent iterate input \(n\).
+```
+for every subsequent iterate input $`n`$.
 
 Induction yields
 
-\[
+```math
 f_M^{\,r}(N_0)\geq N
-\]
+```
+for every positive integer $`r`$, in particular
 
-for every positive integer \(r\), in particular
-
-\[
+```math
 \boxed{
 \forall N\in\mathbb N\;
 \exists M\;
 \operatorname{LNGN}_M>N.
 }
-\]
-
+```
 The complete hierarchy is rebuilt after changing its initial interpretation, preserving U2.
 
 Thus the repaired construction has no uniform finite upper bound across the specified admissible model class.
@@ -593,31 +548,29 @@ Thus the repaired construction has no uniform finite upper bound across the spec
 
 Rayo's original construction uses the standard intended interpretation of first-order set theory.
 
-For a finite formula-length budget \(k\), let
+For a finite formula-length budget $`k`$, let
 
-\[
+```math
 R(k)=
 1+\max\{n:
 n\text{ is uniquely definable by an admissible formula of length }\leq k\}.
-\]
-
+```
 The original Rayo number uses a googol-sized symbol budget, subject to the precise conventions of the Big Number Duel.
 
 See the original source in the references.
 
 ## 5.2. Model-relative definition
 
-For a specified model \(M\), define
+For a specified model $`M`$, define
 
-\[
+```math
 R_M(k)=
 1+\max\{n\in\mathbb N:
 M\models
 \text{some admissible formula of length }\leq k
 \text{ uniquely defines }n\}.
-\]
-
-Formula syntax, formula length, and the natural numbers being considered are external and standard. Satisfaction is evaluated in \(M\).
+```
+Formula syntax, formula length, and the natural numbers being considered are external and standard. Satisfaction is evaluated in $`M`$.
 
 The project distinguishes external formula syntax from internal formula codes, particularly for nonstandard models.
 
@@ -625,32 +578,29 @@ The project distinguishes external formula syntax from internal formula codes, p
 
 Consider
 
-\[
+```math
 \varphi(x):
 \quad
 \text{GCH first fails at }\aleph_x.
-\]
+```
+For each standard $`n`$, generalized Cohen forcing constructs a model $`M_n`$ such that
 
-For each standard \(n\), generalized Cohen forcing constructs a model \(M_n\) such that
-
-\[
+```math
 M_n\models
 \forall x\in\omega\;
 \bigl(\varphi(x)\leftrightarrow x=\bar n\bigr).
-\]
-
+```
 The same formula therefore uniquely defines different standard natural numbers in different models.
 
-If \(k\) is any sufficient finite formula-length budget, then
+If $`k`$ is any sufficient finite formula-length budget, then
 
-\[
+```math
 \boxed{
 \forall n\in\mathbb N\;
 \exists M_n\;
 R_{M_n}(k)>n.
 }
-\]
-
+```
 This establishes model-relative unboundedness for a fixed formula.
 
 ## 5.4. Lean verification
@@ -679,11 +629,10 @@ The original LNGN proposal discusses interpretations into class theories, includ
 
 For the standard full-subset class domain,
 
-\[
+```math
 (V_\kappa,\mathcal P(V_\kappa)),
-\]
-
-the corresponding full-class MK interpretation is available precisely when \(\kappa\) is strongly inaccessible, under the standard formulation used here.
+```
+the corresponding full-class MK interpretation is available precisely when $`\kappa`$ is strongly inaccessible, under the standard formulation used here.
 
 Both repaired LNGN theories have models whose outer set universe contains no strongly inaccessible cardinal.
 
