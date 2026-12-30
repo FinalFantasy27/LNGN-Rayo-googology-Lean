@@ -803,3 +803,48 @@ Its central mathematical question is:
 **To what extent is a large number determined by its defining language, and to what extent does its value depend on the model and the interpretation of the symbols occurring in that language?**
 
 The results show that these sources of numerical growth can be separated and analyzed through precise consistency-strength theorems and formal verification.
+
+---
+
+# Related Projects and External Developments
+
+This repository is part of a broader investigation of large-number definitions, model-relative definability, and formalized googology. The following projects provide relevant external work and points of comparison.
+
+## AI for Googology
+
+[Zhiqiu Cao, AI for Googology](https://github.com/ZhiqiuCao/AI-for-googology) is a large collection of AI-generated research manuscripts on googology, growth rates, computational complexity, ordinal notation systems, and related topics.
+
+One directly relevant manuscript is:
+
+- **[Failure of the Large Number Garden Number Definition and a Canonical Repair](https://github.com/ZhiqiuCao/AI-for-googology/blob/main/googology-related-en/0448%20Failure%20of%20the%20Large%20Number%20Garden%20Number%20Definition%20and%20a%20Canonical%20Repair.pdf)** ([Chinese version](https://github.com/ZhiqiuCao/AI-for-googology/blob/main/googology-related-zh/%E5%A4%A7%E6%95%B0%E8%8A%B1%E5%9B%AD%E6%95%B0%E7%9A%84%E9%97%AE%E9%A2%98%E4%B8%8E%E4%BF%AE%E5%A4%8D.pdf)).
+
+  This manuscript addresses defects in the original Large Number Garden Number (LNGN) definition and proposes a canonical repair. It is directly relevant to the present project, which studies the original Henkin construction, proves its inconsistency under the unrestricted free-variable reading, and develops the two repaired theories (T_{\min}) and (T_{\mathrm{par}}), together with their consistency strengths and model dependence.
+
+  The manuscript should be treated as an external research contribution to compare against the formal results here. Its claims and proposed repair require independent mathematical examination; inclusion in this list does not constitute endorsement or verification.
+
+The repository contains a much broader collection of AI-generated manuscripts. Its README and indexed papers are useful for discovering candidate arguments and related problems, while individual definitions and proofs should be checked against their sources and formal details.
+
+## Project SeventhDay
+
+[Phago000, Project SeventhDay](https://github.com/Phago000/Project-SeventhDay) is a Lean 4 / Mathlib formalization of large-number functions based on first-order set-theoretic naming, truth-jump hierarchies, and second-order Morse–Kelley semantics. Its principal constructions include (\mathrm{RayoV}), (\mathrm{MirrorHier}), (\mathrm{RayoMK}), (\mathrm{MKHier}), and the diagonal function (\mathrm{SeventhDayFn}), culminating in (\mathrm{seventhDayNumber}).
+
+The project is relevant as a substantial formalized comparison point for:
+
+- formula-length-bounded definability of natural numbers;
+- first-order and second-order set-theoretic languages;
+- truth predicates and iterated truth-jump hierarchies;
+- Rayo-style functions and diagonal growth;
+- Lean 4 verification and explicit auditing of axiom dependencies.
+
+**Scope distinction.** Project SeventhDay's README explicitly states that the repository does not claim to formalize or dominate external universe towers or informal large numbers such as LNGN. It should therefore be read as a related formalized googology project, not as a formalization or repair of LNGN.
+
+## Relation to the present project
+
+The three projects address complementary aspects of large-number research:
+
+| Project | Main focus | Relation to this repository |
+| :--- | :--- | :--- |
+| [AI for Googology](https://github.com/ZhiqiuCao/AI-for-googology) | AI-generated research manuscripts across googology; includes a manuscript proposing a repair of the LNGN definition | A source of an external LNGN repair proposal to compare with the Henkin repairs and consistency analysis developed here |
+| [Project SeventhDay](https://github.com/Phago000/Project-SeventhDay) | Lean formalization of Rayo-style definability, truth hierarchies, and MK-based large-number functions | A formalized comparison point for definability, language strength, and proof-assistant methodology |
+| [LNGN-Rayo-googology-Lean](https://github.com/FinalFantasy27/LNGN-Rayo-googology-Lean) | LNGN's Henkin inconsistency, two repairs, consistency strengths, model dependence, and model-relative Rayo functions | The present project |
+
