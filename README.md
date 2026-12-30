@@ -820,9 +820,7 @@ One directly relevant manuscript is:
 
   This manuscript addresses defects in the original Large Number Garden Number (LNGN) definition and proposes a canonical repair. It is directly relevant to the present project, which studies the original Henkin construction, proves its inconsistency under the unrestricted free-variable reading, and develops the two repaired theories (T_{\min}) and (T_{\mathrm{par}}), together with their consistency strengths and model dependence.
 
-  The manuscript should be treated as an external research contribution to compare against the formal results here. Its claims and proposed repair require independent mathematical examination; inclusion in this list does not constitute endorsement or verification.
-
-The repository contains a much broader collection of AI-generated manuscripts. Its README and indexed papers are useful for discovering candidate arguments and related problems, while individual definitions and proofs should be checked against their sources and formal details.
+The repository contains a much broader collection of AI-generated manuscripts. Its README and indexed papers are useful for discovering candidate arguments and related problems.
 
 ## Project SeventhDay
 
@@ -836,7 +834,7 @@ The project is relevant as a substantial formalized comparison point for:
 - Rayo-style functions and diagonal growth;
 - Lean 4 verification and explicit auditing of axiom dependencies.
 
-**Scope distinction.** Project SeventhDay's README explicitly states that the repository does not claim to formalize or dominate external universe towers or informal large numbers such as LNGN. It should therefore be read as a related formalized googology project, not as a formalization or repair of LNGN.
+**Scope distinction.** Project SeventhDay's README explicitly states that the repository does not claim to formalize or dominate external universe towers or informal large numbers such as LNGN.
 
 ## Relation to the present project
 
@@ -844,7 +842,7 @@ The three projects address complementary aspects of large-number research:
 
 | Project | Main focus | Relation to this repository |
 | :--- | :--- | :--- |
-| [AI for Googology](https://github.com/ZhiqiuCao/AI-for-googology) | AI-generated research manuscripts across googology; includes a manuscript proposing a repair of the LNGN definition | A source of an external LNGN repair proposal to compare with the Henkin repairs and consistency analysis developed here |
+| [AI for Googology](https://github.com/ZhiqiuCao/AI-for-googology) | AI-generated research manuscripts across googology; includes a manuscript proposing the repairs of the LNGN definition | A source of an external LNGN repair proposal to compare with the Henkin repairs and consistency analysis developed here |
 | [Project SeventhDay](https://github.com/Phago000/Project-SeventhDay) | Lean formalization of Rayo-style definability, truth hierarchies, and MK-based large-number functions | A formalized comparison point for definability, language strength, and proof-assistant methodology |
-| [LNGN-Rayo-googology-Lean](https://github.com/FinalFantasy27/LNGN-Rayo-googology-Lean) | LNGN's Henkin inconsistency, two repairs, consistency strengths, model dependence, and model-relative Rayo functions | The present project |
+| [LNGN-Rayo-googology-Lean](https://github.com/FinalFantasy27/LNGN-Rayo-googology-Lean) | Lean formalization of LNGN's Henkin inconsistency, two repairs, consistency strengths, model dependence, and model-relative Rayo functions | The present project |
 
