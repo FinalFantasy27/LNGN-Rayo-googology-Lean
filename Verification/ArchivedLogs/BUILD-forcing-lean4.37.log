@@ -1,0 +1,37 @@
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (2344 jobs).
+Core.lean:89:28: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Core.lean:182:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Core.lean:493:2: warning: exponent 10000000000000 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'LNGN.original_instance_inconsistent' depends on axioms: [propext]
+'LNGN.counterexample_no_single_variable' does not depend on any axioms
+'LNGN.unary_henkin_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.parameter_henkin_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.witness_arbitrary_natural' depends on axioms: [propext]
+'LNGN.mem_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.rayo_uniform_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.lngn_witness_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.lngn_tenfold_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.rayo_le_lngn_add_one_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.values_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.u1_single_structure_impossible' depends on axioms: [propext]
+'LNGN.guarded_membership_not_extensional' depends on axioms: [propext]
+'LNGN.unbounded_worldly_heights' does not depend on any axioms
+'LNGN.first_failure_defines' does not depend on any axioms
+'LNGN.singleton_code_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.singleton_constant_defines' does not depend on any axioms
+'LNGN.singleton_source_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.singleton_tenfold_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyByExample.Forcing.exists_first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyByExample.Forcing.generalizedCohen_rayo' depends on axioms: [propext, Classical.choice, Quot.sound]
+4619
+'TopologyByExample.Forcing.rayo_from_generalizedCohen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyByExample.Forcing.firstFailure_models_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyByExample.Forcing.rayo_unbounded_fixed_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+All forcing and formula modules checked successfully.

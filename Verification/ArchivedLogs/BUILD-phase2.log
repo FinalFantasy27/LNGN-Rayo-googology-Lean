@@ -1,0 +1,27 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+/workspace/scratch/243f4d6fa829/LNGN-Rayo-Lean/Core.lean:493:2: warning: exponent 10000000000000 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'LNGN.original_instance_inconsistent' depends on axioms: [propext]
+'LNGN.counterexample_no_single_variable' does not depend on any axioms
+'LNGN.unary_henkin_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.parameter_henkin_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.witness_arbitrary_natural' depends on axioms: [propext]
+'LNGN.mem_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.rayo_uniform_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.lngn_witness_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.lngn_tenfold_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.rayo_le_lngn_add_one_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.values_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.u1_single_structure_impossible' depends on axioms: [propext]
+'LNGN.guarded_membership_not_extensional' depends on axioms: [propext]
+'LNGN.unbounded_worldly_heights' does not depend on any axioms
+'LNGN.first_failure_defines' does not depend on any axioms
+'LNGN.singleton_code_bound' depends on axioms: [propext, Quot.sound]
+'LNGN.singleton_constant_defines' does not depend on any axioms
+'LNGN.singleton_source_budget' depends on axioms: [propext, Quot.sound]
+'LNGN.singleton_tenfold_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.MathlibBridge.sourceInstance_no_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.MathlibBridge.eqFormula_freeVars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.MathlibBridge.constantMember_realize_ZFSet' depends on axioms: [propext, Quot.sound]
+'LNGN.Strength.bounded_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LNGN.Strength.universe_or_rank_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+All source modules checked successfully.
