@@ -241,7 +241,7 @@ The contradiction is already present in the internal Henkin condition; U2 and U3
 Define $`T_{\min}`$ by restricting Henkin formulas to those satisfying
 
 ```math
-\operatorname{FV}(P)=\{x_i\},
+\mathrm{FV}(P)=\{x_i\},
 ```
 with $`P`$ containing no occurrence of $`\Theta`$.
 
@@ -305,7 +305,7 @@ x=0,&\neg\varphi(\vec a).
 The parameterized Henkin witness is therefore unique, and
 
 ```math
-\operatorname{Tr}_\kappa(\ulcorner\varphi\urcorner,\vec a)
+\mathrm{Tr}_\kappa(\ulcorner\varphi\urcorner,\vec a)
 \iff
 \Theta(\ulcorner Q_\varphi\urcorner,i,\vec a)=1.
 ```
@@ -361,9 +361,9 @@ The principle requires such elementary rank-segment pairs above every ordinal.
 
 ```math
 \boxed{
-\operatorname{Con}(T_{\min})
+\mathrm{Con}(T_{\min})
 \iff
-\operatorname{Con}(E).
+\mathrm{Con}(E).
 }
 ```
 The forward construction extracts elementary rank segments from the repaired LNGN hierarchy.
@@ -377,12 +377,12 @@ This gives an exact pure set-theoretic characterization of the consistency stren
 For a rank $`V_\kappa`$, let $`H(\kappa)`$ assert:
 
 1. $`V_\kappa\models\mathrm{ZFC}`$.
-2. The full first-order satisfaction relation $`\operatorname{Tr}_\kappa`$ for $`(V_\kappa,\in)`$ is coded as a set.
+2. The full first-order satisfaction relation $`\mathrm{Tr}_\kappa`$ for $`(V_\kappa,\in)`$ is coded as a set.
 3. A set-coded global choice function $`C`$ exists.
 4. The expanded structure
 
 ```math
-(V_\kappa,\in,\operatorname{Tr}_\kappa,C)
+(V_\kappa,\in,\mathrm{Tr}_\kappa,C)
 ```
 satisfies all expanded ZFC instances, including separation and replacement with both additional predicates.
 
@@ -397,9 +397,9 @@ D=\mathrm{ZFC}+
 
 ```math
 \boxed{
-\operatorname{Con}(T_{\mathrm{par}})
+\mathrm{Con}(T_{\mathrm{par}})
 \iff
-\operatorname{Con}(D).
+\mathrm{Con}(D).
 }
 ```
 The forward direction recovers truth and choice in every sufficiently high internal rank structure.
@@ -457,7 +457,7 @@ D_M(n)=
 m\in\mathbb N:
 \begin{array}{l}
 \exists i<n\;\exists P\\
-\operatorname{MetaCode}(P)<n\\
+\mathrm{MetaCode}(P)<n\\
 U(\mathrm{CNF}(i))\text{ uniquely defines }m
 \end{array}
 \right\}.
@@ -482,7 +482,7 @@ Schematically,
 
 ```math
 \boxed{
-\operatorname{LNGN}_M=f_M^{\,10}(N_0).
+\mathrm{LNGN}_M=f_M^{\,10}(N_0).
 }
 ```
 The original coding conventions and formula budgets are retained in the formal analysis.
@@ -533,7 +533,7 @@ for every positive integer $`r`$, in particular
 \boxed{
 \forall N\in\mathbb N\;
 \exists M\;
-\operatorname{LNGN}_M>N.
+\mathrm{LNGN}_M>N.
 }
 ```
 The complete hierarchy is rebuilt after changing its initial interpretation, preserving U2.
