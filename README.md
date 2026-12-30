@@ -451,17 +451,19 @@ Its function $`f`$ counts distinct natural numbers that are uniquely definable i
 
 For an external model $`M`$, write
 
-```math
+$$
 D_M(n)=
 \left\{
-m\in\mathbb N:
-\begin{array}{l}
-\exists i<n\;\exists P\\
-\mathrm{MetaCode}(P)<n\\
-U(\mathrm{CNF}(i))\text{ uniquely defines }m
-\end{array}
+m\in\mathbb N\;\middle|\;
+\exists i<n\;\exists P\,
+\left(
+\mathrm{MetaCode}(P)<n
+\land
+U(\mathrm{CNF}(i))
+\text{ uniquely defines }m
+\right)
 \right\}.
-```
+$$
 The same number is counted only once, even when several formula-stage pairs define it.
 
 Then
