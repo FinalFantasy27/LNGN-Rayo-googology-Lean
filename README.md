@@ -818,7 +818,7 @@ One directly relevant manuscript is:
 
 - **[Failure of the Large Number Garden Number Definition and a Canonical Repair](https://github.com/ZhiqiuCao/AI-for-googology/blob/main/googology-related-en/0448%20Failure%20of%20the%20Large%20Number%20Garden%20Number%20Definition%20and%20a%20Canonical%20Repair.pdf)** ([Chinese version](https://github.com/ZhiqiuCao/AI-for-googology/blob/main/googology-related-zh/%E5%A4%A7%E6%95%B0%E8%8A%B1%E5%9B%AD%E6%95%B0%E7%9A%84%E9%97%AE%E9%A2%98%E4%B8%8E%E4%BF%AE%E5%A4%8D.pdf)).
 
-  This manuscript addresses defects in the original Large Number Garden Number (LNGN) definition and proposes a canonical repair. It is directly relevant to the present project, which studies the original Henkin construction, proves its inconsistency under the unrestricted free-variable reading, and develops the two repaired theories (T_{\min}) and (T_{\mathrm{par}}), together with their consistency strengths and model dependence.
+  This manuscript addresses defects in the original Large Number Garden Number (LNGN) definition and proposes a canonical repair. It is directly relevant to the present project, which studies the original Henkin construction, proves its inconsistency under the unrestricted free-variable reading, and develops the two repaired theories (T_{\min}) and (T_{\mathrm{par}}), with their model dependence.
 
 The repository contains a much broader collection of AI-generated manuscripts. Its README and indexed papers are useful for discovering candidate arguments and related problems.
 
@@ -842,7 +842,7 @@ The three projects address complementary aspects of large-number research:
 
 | Project | Main focus | Relation to this repository |
 | :--- | :--- | :--- |
-| [AI for Googology](https://github.com/ZhiqiuCao/AI-for-googology) | AI-generated research manuscripts across googology; includes a manuscript proposing the repairs of the LNGN definition | A source of an external LNGN repair proposal to compare with the Henkin repairs and consistency analysis developed here |
+| [AI for Googology](https://github.com/ZhiqiuCao/AI-for-googology) | AI-generated research manuscripts across googology; includes a manuscript proposing the repairs of the LNGN definition, with no exact consistency strength | A source of an external LNGN repair proposal to compare with the Henkin repairs and consistency analysis developed here |
 | [Project SeventhDay](https://github.com/Phago000/Project-SeventhDay) | Lean formalization of Rayo-style definability, truth hierarchies, and MK-based large-number functions | A formalized comparison point for definability, language strength, and proof-assistant methodology |
 | [LNGN-Rayo-googology-Lean](https://github.com/FinalFantasy27/LNGN-Rayo-googology-Lean) | Lean formalization of LNGN's Henkin inconsistency, two repairs, consistency strengths, model dependence, and model-relative Rayo functions | The present project |
 
