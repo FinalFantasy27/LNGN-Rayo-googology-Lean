@@ -8,7 +8,7 @@
 
 **Project maintainer:** [FinalFantasy27](https://github.com/FinalFantasy27/)
 
-This project investigates the mathematical foundations of LNGN (巨大数庭園数, Large Number Garden Number), including an inconsistency in its original Henkin construction, two consistent repairs, their exact relative consistency strengths, and the dependence of the resulting large numbers on model interpretations and Henkin witnesses.
+This project investigates the mathematical foundations of LNGN (巨大数庭園数, Large Number Garden Number), including an inconsistency in its original Henkin diagonal construction, two consistent repairs, their exact relative consistency strengths, and the dependence of the resulting large numbers on model interpretations and Henkin witnesses.
 
 A second direction develops model-relative Rayo functions. It establishes that one fixed first-order formula can define arbitrarily large standard natural numbers across suitable set-theoretic models, with a Lean-verified forcing construction.
 
